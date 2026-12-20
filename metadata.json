@@ -1,0 +1,6 @@
+{
+  "name": "مخطط المساحة والهندسة — T31416/36",
+  "description": "أداة هندسية وطبوغرافية لإنشاء الشكل الهندسي داخل قطعة الأرض T31416/36 انطلاقاً من النقطة A وبالاعتماد على إحداثيات لامبير وقياسات الرفع الميداني.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
